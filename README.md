@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm 3GramC
 
-<!--
-**3GramC/3GramC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer focused on building applications with C# and the .NET ecosystem, while expanding my knowledge of systems programming with Rust.
 
-Here are some ideas to get you started:
+### Technologies & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** C#, Rust
+- **Frameworks:** .NET, ASP.NET Core, WinUI 3
+- **Desktop Development:** Windows App SDK
+- **Architecture:** OOP, REST, MVVM , Feature Based
+- **Tools:** Visual Studio, Git, GitHub
+
+### Featured Projects
+
+**[TinyASR-WinUI3](https://github.com/3GramC/TinyASR-WinUI3)**
+
+An offline Windows speech-to-text application built with WinUI 3, C#, and Telegram TinyASR. Supports audio file transcription and real-time microphone recognition.
+
+### Currently Learning
+
+- Rust and systems programming
+- ASP.NET Core Web API
+- Software Architecture
+
+### GitHub
+
+[GitHub Profile](https://github.com/3GramC)
